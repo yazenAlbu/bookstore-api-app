@@ -1,0 +1,6 @@
+.git
+.env
+.env.*
+*.tfstate*
+*.tfvars*
+*.tfplan
